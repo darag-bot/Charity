@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Charity: Water for Students</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #f9fafc;
+      color: #333;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background: #f9d71c;
+      color: #000;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #ffd900;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .stat {
+      background: #fff;
+      padding: 20px;
+      flex: 1 1 250px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .stat h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #f9d71c;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    footer a {
+      color: #f9d71c;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Students for Clean Water</h1>
+    <p>Skip one coffee. Change one life. Together we can solve the global water crisis.</p>
+    <a href="https://www.charitywater.org/donate" class="btn">Donate Now</a>
+  </header>
+
+  <!-- Impact Section -->
+  <section>
+    <h2>Why It Matters</h2>
+    <div class="stats">
+      <div class="stat">
+        <h3>771M</h3>
+        <p>people worldwide still lack access to clean drinking water.</p>
+      </div>
+      <div class="stat">
+        <h3>$5</h3>
+        <p>could provide clean water to one person for an entire year.</p>
+      </div>
+      <div class="stat">
+        <h3>1 in 10</h3>
+        <p>people on earth are affected by the water crisis today.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Action Section -->
+  <section>
+    <h2>Your Small Action = Big Change</h2>
+    <p>What if your daily coffee budget could bring clean water to someone in need? By giving just a little, 
+    you join a global student movement making a life-changing difference. Share this with your friends, 
+    campus clubs, and organizations — together we’re unstoppable.</p>
+    <a href="https://www.charitywater.org/donate" class="btn">Join the Movement</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Students for Clean Water | Powered by Charity: Water</p>
+    <p>
+      <a href="#">Instagram</a> | 
+      <a href="#">Twitter</a> | 
+      <a href="#">Facebook</a>
+    </p>
+  </footer>
+
+</body>
+</html>
